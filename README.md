@@ -6,4 +6,4 @@ I build apps for iOS and macOS and study how language models behave.
 - [**OpenFront Map Watch**](https://github.com/andresgit763/OpenfrontJoinNotif) — A Swift menu bar app for macOS that alerts you when a favorite map is available.
 - [**libcodecs**](https://github.com/philippe44/libcodecs/pull/1) — My merged C patch fixes WAV byte counting and FLAC compression limits.
 
-**Interests** · Language models, cognitive science / neuroscience, data analysis
+**Interests** · Language models, cognitive science, data analysis, hiking
