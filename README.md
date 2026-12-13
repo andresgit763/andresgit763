@@ -1,6 +1,6 @@
 # Andres Waicman Goncalves
 
-I build apps for iOS and macOS and study how reliably language models behave.
+I build apps for iOS and macOS and study language models behavior.
 
 - [**Coursly**](https://apps.apple.com/us/app/coursly-student-planner/id6773110086) — An iPhone planner that turns Moodle deadlines into a daily study plan.
 - [**OpenFront Map Watch**](https://github.com/andresgit763/OpenfrontJoinNotif) — A Swift menu bar app for macOS that alerts you when a favorite map is available.
